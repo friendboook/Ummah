@@ -28,7 +28,6 @@
             position: relative;
         }
 
-        /* Animated Background Blobs */
         .bg-glow {
             position: fixed;
             border-radius: 50%;
@@ -38,40 +37,15 @@
             animation: floatBlob 10s infinite alternate ease-in-out;
         }
 
-        .glow-1 {
-            width: 300px;
-            height: 300px;
-            background: #0097a7;
-            top: -80px;
-            left: -80px;
-        }
-
-        .glow-2 {
-            width: 320px;
-            height: 320px;
-            background: #003380;
-            bottom: -90px;
-            right: -80px;
-            animation-delay: 2s;
-        }
-
-        .glow-3 {
-            width: 220px;
-            height: 220px;
-            background: #1b7e3c;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
-            opacity: 0.25;
-            animation-delay: 4s;
-        }
+        .glow-1 { width: 300px; height: 300px; background: #0097a7; top: -80px; left: -80px; }
+        .glow-2 { width: 320px; height: 320px; background: #003380; bottom: -90px; right: -80px; animation-delay: 2s; }
+        .glow-3 { width: 220px; height: 220px; background: #1b7e3c; top: 50%; left: 50%; transform: translate(-50%, -50%); opacity: 0.25; animation-delay: 4s; }
 
         @keyframes floatBlob {
             0% { transform: translate(0, 0) scale(1); }
             100% { transform: translate(25px, 30px) scale(1.1); }
         }
 
-        /* Glassmorphism Card */
         .container {
             position: relative;
             z-index: 1;
@@ -87,7 +61,6 @@
             box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.12);
         }
 
-        /* Top Alert Badge */
         .badge {
             display: inline-flex;
             align-items: center;
@@ -116,7 +89,6 @@
             50% { transform: scale(1.4); opacity: 0.5; }
         }
 
-        /* Clickable Logo Wrapper */
         .logo-download-link {
             display: inline-block;
             text-decoration: none;
@@ -126,13 +98,7 @@
             transition: transform 0.25s ease;
         }
 
-        .logo-download-link:hover {
-            transform: translateY(-4px) scale(1.03);
-        }
-
-        .logo-download-link:active {
-            transform: scale(0.96);
-        }
+        .logo-download-link:active { transform: scale(0.96); }
 
         .logo-ring {
             width: 155px;
@@ -186,7 +152,6 @@
             color: #38bdf8;
             font-weight: 500;
             margin-bottom: 18px;
-            letter-spacing: 0.2px;
         }
 
         .org-title {
@@ -197,7 +162,6 @@
             line-height: 1.35;
         }
 
-        /* Notice Text Box */
         .notice-box {
             background: rgba(255, 255, 255, 0.05);
             border: 1px solid rgba(255, 255, 255, 0.1);
@@ -215,7 +179,6 @@
             font-weight: 600;
         }
 
-        /* 3D Download Button */
         .download-btn {
             display: inline-flex;
             align-items: center;
@@ -235,13 +198,30 @@
             transition: all 0.15s ease;
         }
 
-        .download-btn:hover {
-            filter: brightness(1.08);
-        }
-
         .download-btn:active {
             transform: translateY(4px);
             box-shadow: 0 2px 0 #03537d, 0 6px 12px rgba(2, 132, 199, 0.25);
+        }
+
+        .copy-btn {
+            margin-top: 14px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            width: 100%;
+            padding: 11px 16px;
+            border-radius: 12px;
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            color: #e2e8f0;
+            font-size: 14.5px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .copy-btn:active {
+            background: rgba(255, 255, 255, 0.15);
         }
 
         .apk-meta {
@@ -250,7 +230,6 @@
             color: #94a3b8;
         }
 
-        /* Status Toast */
         .status-msg {
             margin-top: 14px;
             padding: 10px 14px;
@@ -258,15 +237,9 @@
             background: rgba(34, 197, 94, 0.16);
             border: 1px solid rgba(34, 197, 94, 0.4);
             color: #86efac;
-            font-size: 14px;
+            font-size: 13.5px;
             font-weight: 500;
             display: none;
-            animation: fadeIn 0.3s ease;
-        }
-
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(6px); }
-            to { opacity: 1; transform: translateY(0); }
         }
 
         .footer {
@@ -290,9 +263,8 @@
             জরুরি অ্যাপ আপডেট বিজ্ঞপ্তি
         </div>
 
-        <!-- লোগোতে ক্লিক করলেই অটো ডাউনলোড -->
         <div>
-            <a href="UmmahUnited-v1.5.apk" download="UmmahUnited-v1.5.apk" class="logo-download-link" id="logoDownload" title="নতুন অ্যাপ ডাউনলোড করতে ক্লিক করুন">
+            <a href="UmmahUnited-v1.5.apk" target="_blank" class="logo-download-link" id="logoDownload">
                 <div class="logo-ring">
                     <img src="logo.jpg" alt="উম্মাহ ইউনাইটেড অর্গানাইজেশন লোগো" class="logo-img">
                 </div>
@@ -313,8 +285,7 @@
             সম্মানিত উম্মাহ ইউনাইটেড অর্গানাইজেশন এর সকল সদস্যবৃন্দ, আপনাদের অবগতির জন্য জানানো যাচ্ছে যে আমাদের পুরনো সার্ভারের স্টোরেজ ফুল হয়ে যাওয়ার কারণে এই অ্যাপের কার্যক্রম বন্ধ করে দেওয়া হয়েছে। <strong>এখন থেকে এই অ্যাপ আর কাজ করবে না।</strong> নতুন অ্যাপ ডাউনলোড করে ইনস্টল করুন। নতুন অ্যাপ পাবলিশ হয়ে গেছে।
         </div>
 
-        <!-- বাড়তি সুবিধার জন্য ডাউনলোড বাটন -->
-        <a href="UmmahUnited-v1.5.apk" download="UmmahUnited-v1.5.apk" class="download-btn" id="btnDownload">
+        <a href="UmmahUnited-v1.5.apk" target="_blank" class="download-btn" id="btnDownload">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
                 <polyline points="7 10 12 15 17 10"/>
@@ -323,11 +294,13 @@
             নতুন অ্যাপ ডাউনলোড করুন (v1.5)
         </a>
 
+        <button type="button" class="copy-btn" id="copyBtn">
+            📋 ডাউনলোড না হলে লিংক কপি করে Chrome-এ পেস্ট করুন
+        </button>
+
         <p class="apk-meta">ফাইল: UmmahUnited-v1.5.apk • ভার্সন ১.৫</p>
 
-        <div class="status-msg" id="statusMsg">
-            ✅ ডাউনলোড শুরু হয়েছে! ডাউনলোড শেষ হলে অ্যাপটি ইনস্টল করুন।
-        </div>
+        <div class="status-msg" id="statusMsg"></div>
 
         <div class="footer">
             © ২০২৬ উম্মাহ ইউনাইটেড অর্গানাইজেশন (UUO)
@@ -336,30 +309,44 @@
 
     <script>
         const apkFileName = "UmmahUnited-v1.5.apk";
-        const logoDownload = document.getElementById("logoDownload");
-        const btnDownload = document.getElementById("btnDownload");
+        const fullApkUrl = new URL(apkFileName, window.location.href).href;
         const statusMsg = document.getElementById("statusMsg");
 
-        function triggerDownload(event) {
-            event.preventDefault();
-
-            // অটোমেটিক ডাউনলোড ট্রিগার
-            const link = document.createElement("a");
-            link.href = apkFileName;
-            link.setAttribute("download", apkFileName);
-            document.body.appendChild(link);
-            link.click();
-            document.body.removeChild(link);
-
-            // ইউজারকে কনফার্মেশন মেসেজ দেখানো
+        function showMsg(text) {
+            statusMsg.textContent = text;
             statusMsg.style.display = "block";
             setTimeout(() => {
                 statusMsg.style.display = "none";
             }, 6000);
         }
 
-        logoDownload.addEventListener("click", triggerDownload);
-        btnDownload.addEventListener("click", triggerDownload);
+        function startDirectDownload() {
+            window.location.href = fullApkUrl;
+            showMsg("⏳ ডাউনলোড শুরু না হলে নিচের বাটন থেকে লিংক কপি করে Chrome ব্রাউজারে ওপেন করুন।");
+        }
+
+        document.getElementById("logoDownload").addEventListener("click", startDirectDownload);
+        document.getElementById("btnDownload").addEventListener("click", startDirectDownload);
+
+        document.getElementById("copyBtn").addEventListener("click", function () {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(fullApkUrl).then(() => {
+                    showMsg("✅ লিংক কপি হয়েছে! এখন Chrome ব্রাউজারে পেস্ট করে ডাউনলোড করুন।");
+                }).catch(() => fallbackCopy(fullApkUrl));
+            } else {
+                fallbackCopy(fullApkUrl);
+            }
+        });
+
+        function fallbackCopy(text) {
+            const tempInput = document.createElement("input");
+            tempInput.value = text;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand("copy");
+            document.body.removeChild(tempInput);
+            showMsg("✅ লিংক কপি হয়েছে! এখন Chrome ব্রাউজারে পেস্ট করে ডাউনলোড করুন।");
+        }
     </script>
 
 </body>
