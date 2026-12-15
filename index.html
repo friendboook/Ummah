@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>জরুরি বিজ্ঞপ্তি - উম্মাহ ইউনাইটেড অর্গানাইজেশন</title>
+    <title>উম্মাহ ইউনাইটেড অর্গানাইজেশন - অ্যাপ ডাউনলোড (v1.8)</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -22,163 +22,184 @@
             align-items: center;
             justify-content: center;
             padding: 20px;
-            background: #07131f;
+            background: #06101c;
             color: #f1f5f9;
             overflow-x: hidden;
             position: relative;
         }
 
+        /* Animated Background Blobs */
         .bg-glow {
             position: fixed;
             border-radius: 50%;
-            filter: blur(85px);
+            filter: blur(90px);
             z-index: 0;
-            opacity: 0.45;
+            opacity: 0.42;
             animation: floatBlob 10s infinite alternate ease-in-out;
         }
 
         .glow-1 { width: 300px; height: 300px; background: #0097a7; top: -80px; left: -80px; }
-        .glow-2 { width: 320px; height: 320px; background: #003380; bottom: -90px; right: -80px; animation-delay: 2s; }
-        .glow-3 { width: 220px; height: 220px; background: #1b7e3c; top: 50%; left: 50%; transform: translate(-50%, -50%); opacity: 0.25; animation-delay: 4s; }
+        .glow-2 { width: 320px; height: 320px; background: #16a34a; bottom: -90px; right: -80px; animation-delay: 2s; }
+        .glow-3 { width: 240px; height: 240px; background: #0044aa; top: 50%; left: 50%; transform: translate(-50%, -50%); opacity: 0.28; animation-delay: 4s; }
 
         @keyframes floatBlob {
             0% { transform: translate(0, 0) scale(1); }
             100% { transform: translate(25px, 30px) scale(1.1); }
         }
 
-        .container {
+        /* Main Glassmorphism Card */
+        .card {
             position: relative;
             z-index: 1;
             width: 100%;
-            max-width: 460px;
-            background: rgba(15, 29, 46, 0.72);
+            max-width: 450px;
+            background: rgba(13, 27, 42, 0.76);
             backdrop-filter: blur(18px);
             -webkit-backdrop-filter: blur(18px);
             border: 1px solid rgba(255, 255, 255, 0.14);
-            border-radius: 26px;
-            padding: 32px 24px 28px;
+            border-radius: 28px;
+            padding: 30px 24px 26px;
             text-align: center;
-            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+            box-shadow: 0 25px 55px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.12);
         }
 
-        .badge {
+        /* Top Version Badge */
+        .version-badge {
             display: inline-flex;
             align-items: center;
             gap: 8px;
-            background: rgba(239, 68, 68, 0.16);
-            border: 1px solid rgba(239, 68, 68, 0.45);
-            color: #fca5a5;
-            padding: 6px 16px;
+            background: rgba(34, 197, 94, 0.15);
+            border: 1px solid rgba(34, 197, 94, 0.45);
+            color: #86efac;
+            padding: 5px 15px;
             border-radius: 50px;
-            font-size: 14px;
+            font-size: 13.5px;
             font-weight: 600;
-            margin-bottom: 22px;
+            margin-bottom: 20px;
         }
 
-        .badge-dot {
+        .live-dot {
             width: 8px;
             height: 8px;
-            background: #ef4444;
+            background: #22c55e;
             border-radius: 50%;
-            box-shadow: 0 0 10px #ef4444;
-            animation: pulseDot 1.4s infinite;
+            box-shadow: 0 0 10px #22c55e;
+            animation: pulse 1.5s infinite;
         }
 
-        @keyframes pulseDot {
+        @keyframes pulse {
             0%, 100% { transform: scale(1); opacity: 1; }
             50% { transform: scale(1.4); opacity: 0.5; }
         }
 
-        .logo-download-link {
+        /* Logo Section */
+        .logo-link {
             display: inline-block;
-            text-decoration: none;
             position: relative;
-            margin-bottom: 12px;
-            cursor: pointer;
+            text-decoration: none;
+            margin-bottom: 14px;
             transition: transform 0.25s ease;
         }
 
-        .logo-download-link:active { transform: scale(0.96); }
+        .logo-link:hover { transform: translateY(-4px) scale(1.03); }
+        .logo-link:active { transform: scale(0.96); }
 
-        .logo-ring {
-            width: 155px;
-            height: 155px;
-            padding: 7px;
-            border-radius: 34px;
+        .logo-frame {
+            width: 136px;
+            height: 136px;
+            padding: 6px;
+            border-radius: 32px;
             background: linear-gradient(135deg, #00bcd4, #0044aa, #22c55e, #f59e0b);
-            box-shadow: 0 12px 30px rgba(0, 188, 212, 0.35);
-            animation: ringGlow 3s infinite alternate;
-            position: relative;
-        }
-
-        @keyframes ringGlow {
-            0% { box-shadow: 0 10px 25px rgba(0, 188, 212, 0.3); }
-            100% { box-shadow: 0 14px 38px rgba(34, 197, 94, 0.55); }
+            box-shadow: 0 12px 32px rgba(0, 188, 212, 0.32);
         }
 
         .logo-img {
             width: 100%;
             height: 100%;
             object-fit: cover;
-            border-radius: 28px;
+            border-radius: 26px;
             background: #ffffff;
             display: block;
         }
 
-        .download-badge-icon {
+        .verified-icon {
             position: absolute;
-            bottom: -6px;
-            right: -6px;
-            width: 42px;
-            height: 42px;
+            bottom: -5px;
+            right: -5px;
+            width: 36px;
+            height: 36px;
             background: linear-gradient(135deg, #16a34a, #0d9488);
-            border: 3px solid #0f1d2e;
+            border: 3px solid #0d1b2a;
             border-radius: 50%;
             display: flex;
             align-items: center;
             justify-content: center;
             color: #ffffff;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
-            animation: bounceIcon 1.8s infinite;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
         }
 
-        @keyframes bounceIcon {
-            0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-4px); }
+        .app-name {
+            font-size: 23px;
+            font-weight: 700;
+            color: #ffffff;
+            line-height: 1.3;
+            margin-bottom: 4px;
         }
 
-        .tap-hint {
-            font-size: 13.5px;
+        .app-sub {
+            font-size: 14px;
             color: #38bdf8;
             font-weight: 500;
             margin-bottom: 18px;
         }
 
-        .org-title {
-            font-size: 22px;
-            font-weight: 700;
-            color: #ffffff;
-            margin-bottom: 14px;
-            line-height: 1.35;
+        /* Info Chips */
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            margin-bottom: 20px;
         }
 
-        .notice-box {
+        .info-box {
             background: rgba(255, 255, 255, 0.05);
-            border: 1px solid rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.09);
+            border-radius: 14px;
+            padding: 10px 6px;
+        }
+
+        .info-label {
+            font-size: 12px;
+            color: #94a3b8;
+            display: block;
+        }
+
+        .info-val {
+            font-size: 14.5px;
+            font-weight: 700;
+            color: #f8fafc;
+        }
+
+        /* Feature List */
+        .features {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.08);
             border-radius: 16px;
-            padding: 18px 16px;
+            padding: 14px 16px;
             margin-bottom: 22px;
-            text-align: justify;
-            font-size: 15.5px;
-            line-height: 1.75;
-            color: #e2e8f0;
+            text-align: left;
+            font-size: 14.5px;
+            color: #cbd5e1;
+            line-height: 1.8;
         }
 
-        .notice-box strong {
-            color: #fde047;
-            font-weight: 600;
+        .features div {
+            display: flex;
+            align-items: center;
+            gap: 8px;
         }
 
+        /* 3D Download Button */
         .download-btn {
             display: inline-flex;
             align-items: center;
@@ -186,23 +207,25 @@
             gap: 10px;
             width: 100%;
             padding: 15px 20px;
-            border-radius: 14px;
+            border-radius: 15px;
             background: linear-gradient(135deg, #0097a7, #0284c7);
             color: #ffffff;
             text-decoration: none;
-            font-size: 17px;
+            font-size: 17.5px;
             font-weight: 700;
             border: none;
             cursor: pointer;
-            box-shadow: 0 6px 0 #03537d, 0 12px 24px rgba(2, 132, 199, 0.35);
+            box-shadow: 0 6px 0 #03537d, 0 12px 26px rgba(2, 132, 199, 0.38);
             transition: all 0.15s ease;
         }
 
+        .download-btn:hover { filter: brightness(1.08); }
         .download-btn:active {
             transform: translateY(4px);
             box-shadow: 0 2px 0 #03537d, 0 6px 12px rgba(2, 132, 199, 0.25);
         }
 
+        /* Copy Link Backup Button */
         .copy-btn {
             margin-top: 14px;
             display: inline-flex;
@@ -212,23 +235,16 @@
             width: 100%;
             padding: 11px 16px;
             border-radius: 12px;
-            background: rgba(255, 255, 255, 0.08);
-            border: 1px solid rgba(255, 255, 255, 0.18);
+            background: rgba(255, 255, 255, 0.07);
+            border: 1px solid rgba(255, 255, 255, 0.16);
             color: #e2e8f0;
-            font-size: 14.5px;
+            font-size: 14px;
             font-weight: 600;
             cursor: pointer;
+            transition: background 0.2s ease;
         }
 
-        .copy-btn:active {
-            background: rgba(255, 255, 255, 0.15);
-        }
-
-        .apk-meta {
-            margin-top: 12px;
-            font-size: 13px;
-            color: #94a3b8;
-        }
+        .copy-btn:active { background: rgba(255, 255, 255, 0.15); }
 
         .status-msg {
             margin-top: 14px;
@@ -242,8 +258,14 @@
             display: none;
         }
 
+        .file-meta {
+            margin-top: 12px;
+            font-size: 12.5px;
+            color: #94a3b8;
+        }
+
         .footer {
-            margin-top: 22px;
+            margin-top: 20px;
             padding-top: 14px;
             border-top: 1px solid rgba(255, 255, 255, 0.08);
             font-size: 12.5px;
@@ -257,48 +279,64 @@
     <div class="bg-glow glow-2"></div>
     <div class="bg-glow glow-3"></div>
 
-    <main class="container">
-        <div class="badge">
-            <span class="badge-dot"></span>
-            জরুরি অ্যাপ আপডেট বিজ্ঞপ্তি
+    <main class="card">
+        <div class="version-badge">
+            <span class="live-dot"></span>
+            অফিশিয়াল অ্যাপ • ভার্সন ১.৮
         </div>
 
         <div>
-            <a href="UmmahUnited-v1.5.apk" target="_blank" class="logo-download-link" id="logoDownload">
-                <div class="logo-ring">
+            <a href="UmmahUnited-v1.8.apk" target="_blank" class="logo-link" id="logoDownload" title="ডাউনলোড করতে ক্লিক করুন">
+                <div class="logo-frame">
                     <img src="logo.jpg" alt="উম্মাহ ইউনাইটেড অর্গানাইজেশন লোগো" class="logo-img">
                 </div>
-                <div class="download-badge-icon" aria-hidden="true">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-                        <polyline points="7 10 12 15 17 10"/>
-                        <line x1="12" y1="15" x2="12" y2="3"/>
+                <div class="verified-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="20 6 9 17 4 12"></polyline>
                     </svg>
                 </div>
             </a>
-            <p class="tap-hint">👆 নতুন অ্যাপ ডাউনলোড করতে লোগোতে ক্লিক করুন</p>
         </div>
 
-        <h1 class="org-title">উম্মাহ ইউনাইটেড অর্গানাইজেশন</h1>
+        <h1 class="app-name">উম্মাহ ইউনাইটেড অর্গানাইজেশন</h1>
+        <p class="app-sub">Ummah United Official Android App</p>
 
-        <div class="notice-box">
-            সম্মানিত উম্মাহ ইউনাইটেড অর্গানাইজেশন এর সকল সদস্যবৃন্দ, আপনাদের অবগতির জন্য জানানো যাচ্ছে যে আমাদের পুরনো সার্ভারের স্টোরেজ ফুল হয়ে যাওয়ার কারণে এই অ্যাপের কার্যক্রম বন্ধ করে দেওয়া হয়েছে। <strong>এখন থেকে এই অ্যাপ আর কাজ করবে না।</strong> নতুন অ্যাপ ডাউনলোড করে ইনস্টল করুন। নতুন অ্যাপ পাবলিশ হয়ে গেছে।
+        <div class="info-grid">
+            <div class="info-box">
+                <span class="info-label">ভার্সন</span>
+                <span class="info-val">v1.8</span>
+            </div>
+            <div class="info-box">
+                <span class="info-label">প্ল্যাটফর্ম</span>
+                <span class="info-val">Android</span>
+            </div>
+            <div class="info-box">
+                <span class="info-label">সিস্টেম</span>
+                <span class="info-val">অফলাইন</span>
+            </div>
         </div>
 
-        <a href="UmmahUnited-v1.5.apk" target="_blank" class="download-btn" id="btnDownload">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <div class="features">
+            <div>⚡ সুপার ফাস্ট ও স্মুথ পারফরম্যান্স</div>
+            <div>📶 অফলাইন সাপোর্ট — কম ইন্টারনেটেও চলবে</div>
+            <div>📱 সব ধরনের অ্যান্ড্রয়েড ফোনের জন্য উপযোগী</div>
+            <div>🔒 ১০০% নিরাপদ ও অফিশিয়াল ভার্সন</div>
+        </div>
+
+        <a href="UmmahUnited-v1.8.apk" target="_blank" class="download-btn" id="btnDownload">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
                 <polyline points="7 10 12 15 17 10"/>
                 <line x1="12" y1="15" x2="12" y2="3"/>
             </svg>
-            নতুন অ্যাপ ডাউনলোড করুন (v1.5)
+            অ্যাপ ডাউনলোড করুন (v1.8)
         </a>
 
         <button type="button" class="copy-btn" id="copyBtn">
             📋 ডাউনলোড না হলে লিংক কপি করে Chrome-এ পেস্ট করুন
         </button>
 
-        <p class="apk-meta">ফাইল: UmmahUnited-v1.5.apk • ভার্সন ১.৫</p>
+        <p class="file-meta">ফাইল: UmmahUnited-v1.8.apk</p>
 
         <div class="status-msg" id="statusMsg"></div>
 
@@ -308,7 +346,7 @@
     </main>
 
     <script>
-        const apkFileName = "UmmahUnited-v1.5.apk";
+        const apkFileName = "UmmahUnited-v1.8.apk";
         const fullApkUrl = new URL(apkFileName, window.location.href).href;
         const statusMsg = document.getElementById("statusMsg");
 
@@ -322,7 +360,7 @@
 
         function startDirectDownload() {
             window.location.href = fullApkUrl;
-            showMsg("⏳ ডাউনলোড শুরু না হলে নিচের বাটন থেকে লিংক কপি করে Chrome ব্রাউজারে ওপেন করুন।");
+            showMsg("✅ ডাউনলোড শুরু হয়েছে! না হলে নিচের বাটন থেকে লিংক কপি করে Chrome-এ ওপেন করুন।");
         }
 
         document.getElementById("logoDownload").addEventListener("click", startDirectDownload);
@@ -331,7 +369,7 @@
         document.getElementById("copyBtn").addEventListener("click", function () {
             if (navigator.clipboard && navigator.clipboard.writeText) {
                 navigator.clipboard.writeText(fullApkUrl).then(() => {
-                    showMsg("✅ লিংক কপি হয়েছে! এখন Chrome ব্রাউজারে পেস্ট করে ডাউনলোড করুন।");
+                    showMsg("✅ ডাউনলোড লিংক কপি হয়েছে! এখন Chrome ব্রাউজারে পেস্ট করুন।");
                 }).catch(() => fallbackCopy(fullApkUrl));
             } else {
                 fallbackCopy(fullApkUrl);
@@ -345,7 +383,7 @@
             tempInput.select();
             document.execCommand("copy");
             document.body.removeChild(tempInput);
-            showMsg("✅ লিংক কপি হয়েছে! এখন Chrome ব্রাউজারে পেস্ট করে ডাউনলোড করুন।");
+            showMsg("✅ ডাউনলোড লিংক কপি হয়েছে! এখন Chrome ব্রাউজারে পেস্ট করুন।");
         }
     </script>
 
